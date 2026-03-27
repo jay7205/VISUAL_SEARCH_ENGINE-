@@ -24,6 +24,8 @@ ENV/
 # Raw dataset images — download from Kaggle (see README)
 data/raw/images/
 data/raw/myntradataset/
+data/raw/*.zip
+data/images/
 
 # FAISS index and embeddings — regenerate by running Notebook 02
 data/processed/index.bin
