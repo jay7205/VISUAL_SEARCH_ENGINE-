@@ -1,0 +1,58 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+
+# ─── Virtual Environments ─────────────────────────────────────────────────────
+venv/
+env/
+.env
+.venv/
+ENV/
+
+# ─── Jupyter Notebooks ────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── Large Data Files (DO NOT COMMIT) ────────────────────────────────────────
+# Raw dataset images — download from Kaggle (see README)
+data/raw/images/
+data/raw/myntradataset/
+
+# FAISS index and embeddings — regenerate by running Notebook 02
+data/processed/index.bin
+data/processed/image_metadata.pkl
+data/processed/embeddings/
+data/processed/faiss_index/
+
+# ─── Model Weights ────────────────────────────────────────────────────────────
+# Regenerate by running Notebook 03
+models/resnet50_finetuned.pth
+models/*.pth
+models/*.pt
+
+# ─── IDE & OS ─────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Kaggle Credentials ───────────────────────────────────────────────────────
+kaggle.json
+.kaggle/
+
+# ─── Streamlit ────────────────────────────────────────────────────────────────
+.streamlit/
+
+# ─── Misc ─────────────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+.gemini/
